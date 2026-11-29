@@ -1,19 +1,6 @@
 {
  "events": [
   {
-   "summary": "Sarah engagement party",
-   "start": {
-    "dateTime": "2026-11-28T18:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-11-28T19:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Francis - U12 Boys Hockey Fixture (Time TBC)",
    "start": {
     "date": "2026-11-29"
@@ -456,6 +443,42 @@
    },
    "status": "confirmed",
    "location": "Emmerson Pool Hire",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Stockeld Park with Cravens",
+   "start": {
+    "date": "2026-12-19"
+   },
+   "end": {
+    "date": "2026-12-20"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "QEHS: Christmas holidays (school closed)",
+   "start": {
+    "date": "2026-12-19"
+   },
+   "end": {
+    "date": "2027-01-05"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis - Hockey U10/U12 Open Session",
+   "start": {
+    "dateTime": "2026-12-19T09:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2026-12-19T10:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "The Lindum",
    "eventType": "DEFAULT"
   }
  ]
