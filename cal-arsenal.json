@@ -1,21 +1,6 @@
 {
  "events": [
   {
-   "summary": "Arsenal vs Manchester City (H)",
-   "start": {
-    "dateTime": "2026-11-29T16:30:00Z",
-    "timeZone": "UTC"
-   },
-   "end": {
-    "dateTime": "2026-11-29T18:30:00Z",
-    "timeZone": "UTC"
-   },
-   "status": "confirmed",
-   "location": "Emirates Stadium, London",
-   "eventType": "DEFAULT",
-   "description": "Premier League | Matchweek 12 | Watch live on UK - Sky Sports | BBC Radio 5 Live. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSMCI"
-  },
-  {
    "summary": "Brentford vs Arsenal (A)",
    "start": {
     "dateTime": "2026-12-02T20:15:00Z",
