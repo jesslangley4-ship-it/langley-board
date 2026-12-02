@@ -940,31 +940,8 @@
      The board reads this instead of calling window.claude / MCP, so it renders
      on a plain browser (the kitchen Raspberry Pi) with no Claude login. */
   var BAKED = {
-    "generatedISO": "2026-12-01T15:05:52.405Z",
+    "generatedISO": "2026-12-02T07:06:38.503Z",
     "primary": [
-      {
-        "summary": "Francis: Salvation Army hamper items due at school",
-        "start": {
-          "date": "2026-12-01"
-        },
-        "end": {
-          "date": "2026-12-02"
-        },
-        "status": "confirmed"
-      },
-      {
-        "summary": "Francis - Hull Hockey Training",
-        "start": {
-          "dateTime": "2026-12-01T18:00:00Z",
-          "timeZone": "Europe/London"
-        },
-        "end": {
-          "dateTime": "2026-12-01T19:00:00Z",
-          "timeZone": "Europe/London"
-        },
-        "status": "confirmed",
-        "location": "Hymers College, Hymers Avenue, Hull HU3 1LW"
-      },
       {
         "summary": "Francis - Hockey Academy Night (U10/U12)",
         "start": {
@@ -1112,32 +1089,20 @@
         },
         "status": "confirmed",
         "location": "The Lindum"
+      },
+      {
+        "summary": "Jess in office",
+        "start": {
+          "date": "2026-12-11"
+        },
+        "end": {
+          "date": "2026-12-12"
+        },
+        "status": "confirmed",
+        "colorId": "11"
       }
     ],
     "familyTicker": [
-      {
-        "summary": "Francis: Salvation Army hamper items due at school",
-        "start": {
-          "date": "2026-12-01"
-        },
-        "end": {
-          "date": "2026-12-02"
-        },
-        "status": "confirmed"
-      },
-      {
-        "summary": "Francis - Hull Hockey Training",
-        "start": {
-          "dateTime": "2026-12-01T18:00:00Z",
-          "timeZone": "Europe/London"
-        },
-        "end": {
-          "dateTime": "2026-12-01T19:00:00Z",
-          "timeZone": "Europe/London"
-        },
-        "status": "confirmed",
-        "location": "Hymers College, Hymers Avenue, Hull HU3 1LW"
-      },
       {
         "summary": "Francis - Hockey Academy Night (U10/U12)",
         "start": {
@@ -1549,6 +1514,19 @@
           "timeZone": "Europe/London"
         },
         "status": "confirmed"
+      },
+      {
+        "summary": "Francis - Hull Hockey Training",
+        "start": {
+          "dateTime": "2026-12-22T18:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2026-12-22T19:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed",
+        "location": "Hymers College, Hymers Avenue, Hull HU3 1LW"
       }
     ],
     "alex": [
@@ -1701,7 +1679,7 @@
         },
         "status": "confirmed",
         "location": "Tottenham Hotspur Stadium, London",
-        "description": "Premier League | Matchweek 14 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com"
+        "description": "Premier League | Matchweek 14 | Watch live on UK - Sky Sports"
       },
       {
         "summary": "Arsenal vs Real Madrid (H)",
@@ -1894,12 +1872,11 @@
      date — if today isn't in the map, it falls back to '' (nothing planned)
      rather than showing a stale day. */
   var WEEK_MEAL_PLAN = {
-    "2026-12-01": { meal: "Air-fryer frozen fishcakes with mash & peas", note: "Hull hockey training 6-7pm (Hymers College) plus travel \u2014 air fryer gets tea done fast either side" },
     "2026-12-02": { meal: "Air-fryer halloumi & veg wraps with sweet potato wedges", note: "Hockey Academy Night 6:15-7:45pm (The Lindum) \u2014 a new one to try, ready in 20 minutes either side of the run" },
     "2026-12-03": { meal: "Mediterranean baked cod with tomatoes, chickpeas & couscous", note: "Free evening \u2014 a new one to try to round off the week" },
     "2026-12-04": { meal: "Air-fryer peri-peri cod with sweet potato wedges & corn", note: "" }
   };
-  var WEEK_MEAL_PLAN_UPDATED = '2026-12-01T15:05:49Z';
+  var WEEK_MEAL_PLAN_UPDATED = '2026-12-02T07:06:35Z';
 
   var TEA_TONIGHT = (function(){
     var todayISO = ymdLocal(new Date());

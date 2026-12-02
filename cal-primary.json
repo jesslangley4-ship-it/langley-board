@@ -1,31 +1,6 @@
 {
  "events": [
   {
-   "summary": "Francis: Salvation Army hamper items due at school",
-   "start": {
-    "date": "2026-12-01"
-   },
-   "end": {
-    "date": "2026-12-02"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Francis - Hull Hockey Training",
-   "start": {
-    "dateTime": "2026-12-01T18:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-01T19:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "Hymers College, Hymers Avenue, Hull HU3 1LW",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Francis - Hockey Academy Night (U10/U12)",
    "start": {
     "dateTime": "2026-12-02T18:15:00Z",
@@ -469,6 +444,20 @@
     "timeZone": "Europe/London"
    },
    "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis - Hull Hockey Training",
+   "start": {
+    "dateTime": "2026-12-22T18:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2026-12-22T19:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Hymers College, Hymers Avenue, Hull HU3 1LW",
    "eventType": "DEFAULT"
   }
  ]
