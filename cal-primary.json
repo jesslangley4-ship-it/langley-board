@@ -1,20 +1,6 @@
 {
  "events": [
   {
-   "summary": "Francis - Hockey Academy Night (U10/U12)",
-   "start": {
-    "dateTime": "2026-12-02T18:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-02T19:45:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "The Lindum",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Gymnastics",
    "start": {
     "dateTime": "2026-12-04T09:30:00Z",
@@ -82,7 +68,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Frank James and Alfie's party",
+   "summary": "Frank James and Alfie’s party",
    "start": {
     "dateTime": "2026-12-05T14:00:00Z",
     "timeZone": "Europe/London"
@@ -458,6 +444,31 @@
    },
    "status": "confirmed",
    "location": "Hymers College, Hymers Avenue, Hull HU3 1LW",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Nursery closed for Christmas (date to be confirmed)",
+   "start": {
+    "date": "2026-12-23"
+   },
+   "end": {
+    "date": "2026-12-24"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis - Hockey Academy Night (U10/U12)",
+   "start": {
+    "dateTime": "2026-12-23T18:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2026-12-23T19:45:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "The Lindum",
    "eventType": "DEFAULT"
   }
  ]
