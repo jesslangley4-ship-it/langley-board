@@ -147,6 +147,17 @@
    "eventType": "DEFAULT"
   },
   {
+   "summary": "Francis: Christmas Jumper Day",
+   "start": {
+    "date": "2026-12-10"
+   },
+   "end": {
+    "date": "2026-12-11"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
    "summary": "Jess in office",
    "start": {
     "date": "2026-12-11"
@@ -317,6 +328,19 @@
    "eventType": "DEFAULT"
   },
   {
+   "summary": "Francis: QEHS Evening Christmas Concert",
+   "start": {
+    "dateTime": "2026-12-15T18:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2026-12-15T20:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
    "summary": "Nursery Christmas Party",
    "start": {
     "date": "2026-12-16"
@@ -339,6 +363,17 @@
    },
    "status": "confirmed",
    "location": "The Lindum",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis: Civvies Day (non-uniform) + Talent Shows",
+   "start": {
+    "date": "2026-12-18"
+   },
+   "end": {
+    "date": "2026-12-19"
+   },
+   "status": "confirmed",
    "eventType": "DEFAULT"
   },
   {
