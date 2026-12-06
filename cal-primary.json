@@ -1,46 +1,6 @@
 {
  "events": [
   {
-   "summary": "Francis: Lindum Hockey vs Rotherham (Away) — time TBC",
-   "start": {
-    "date": "2026-12-05"
-   },
-   "end": {
-    "date": "2026-12-06"
-   },
-   "status": "confirmed",
-   "location": "Sheffield Hallam University Sports Park, S9 1UA",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Francis - Hockey U10/U12 Open Session",
-   "start": {
-    "dateTime": "2026-12-05T09:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-05T10:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "The Lindum",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Frank James and Alfie's party",
-   "start": {
-    "dateTime": "2026-12-05T14:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-05T16:45:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "Airkings Trampoline Park",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Francis - Humber County U13 Hockey Tournament",
    "start": {
     "dateTime": "2026-12-06T10:00:00Z",
@@ -491,6 +451,20 @@
    },
    "status": "confirmed",
    "location": "Emmerson Pool Hire",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis - Hockey U10/U12 Open Session",
+   "start": {
+    "dateTime": "2026-12-26T09:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2026-12-26T10:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "The Lindum",
    "eventType": "DEFAULT"
   }
  ]
