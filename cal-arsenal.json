@@ -1,21 +1,6 @@
 {
  "events": [
   {
-   "summary": "Tottenham Hotspur vs Arsenal (A)",
-   "start": {
-    "dateTime": "2026-12-06T16:30:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-06T18:30:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "Tottenham Hotspur Stadium, London",
-   "eventType": "DEFAULT",
-   "description": "Premier League | Matchweek 14 | Watch live on UK - Sky Sports | BBC Radio 5 Live. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #TOTARS"
-  },
-  {
    "summary": "Arsenal vs Real Madrid (H)",
    "start": {
     "dateTime": "2026-12-09T20:00:00Z",
@@ -194,6 +179,21 @@
    "location": "MKM Stadium, Hull",
    "eventType": "DEFAULT",
    "description": "Premier League | Matchweek 21 | Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #HULARS"
+  },
+  {
+   "summary": "Real Betis vs Arsenal (A)",
+   "start": {
+    "dateTime": "2027-01-20T20:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-20T22:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Estadio La Cartuja de Sevilla, Sevilla",
+   "eventType": "DEFAULT",
+   "description": "UEFA Champions League | Matchweek 7 | TV: Check local guides. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARS"
   }
  ]
 }

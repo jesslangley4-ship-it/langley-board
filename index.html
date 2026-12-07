@@ -940,20 +940,8 @@
      The board reads this instead of calling window.claude / MCP, so it renders
      on a plain browser (the kitchen Raspberry Pi) with no Claude login. */
   var BAKED = {
-    "generatedISO": "2026-12-06T15:06:23.163Z",
+    "generatedISO": "2026-12-07T07:06:18.714Z",
     "primary": [
-      {
-        "summary": "Francis - Humber County U13 Hockey Tournament",
-        "start": {
-          "dateTime": "2026-12-06T10:00:00Z",
-          "timeZone": "Europe/London"
-        },
-        "end": {
-          "dateTime": "2026-12-06T12:00:00Z",
-          "timeZone": "Europe/London"
-        },
-        "status": "confirmed"
-      },
       {
         "summary": "Francis: Pay Lincolnshire Music guitar invoice (£240.35) - due by 7 Dec",
         "start": {
@@ -1141,21 +1129,58 @@
           "timeZone": "Europe/London"
         },
         "status": "confirmed"
-      }
-    ],
-    "familyTicker": [
+      },
       {
-        "summary": "Francis - Humber County U13 Hockey Tournament",
+        "summary": "Pre-school Christmas Nativity – St Andrews Church (Mathilda, 2027 leaver)",
         "start": {
-          "dateTime": "2026-12-06T10:00:00Z",
+          "dateTime": "2026-12-15T18:00:00Z",
           "timeZone": "Europe/London"
         },
         "end": {
-          "dateTime": "2026-12-06T12:00:00Z",
+          "dateTime": "2026-12-15T18:30:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed",
+        "location": "St Andrews Church",
+        "colorId": "4"
+      },
+      {
+        "summary": "Francis - Hull Hockey Training",
+        "start": {
+          "dateTime": "2026-12-15T18:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2026-12-15T19:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed",
+        "location": "Hymers College, Hymers Avenue, Hull HU3 1LW"
+      },
+      {
+        "summary": "Francis: QEHS Evening Christmas Concert",
+        "start": {
+          "dateTime": "2026-12-15T18:30:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2026-12-15T20:00:00Z",
           "timeZone": "Europe/London"
         },
         "status": "confirmed"
       },
+      {
+        "summary": "Nursery Christmas Party",
+        "start": {
+          "date": "2026-12-16"
+        },
+        "end": {
+          "date": "2026-12-17"
+        },
+        "status": "confirmed"
+      }
+    ],
+    "familyTicker": [
       {
         "summary": "Francis: Pay Lincolnshire Music guitar invoice (£240.35) - due by 7 Dec",
         "start": {
@@ -1701,20 +1726,6 @@
     ],
     "arsenal": [
       {
-        "summary": "Tottenham Hotspur vs Arsenal (A)",
-        "start": {
-          "dateTime": "2026-12-06T16:30:00Z",
-          "timeZone": "Europe/London"
-        },
-        "end": {
-          "dateTime": "2026-12-06T18:30:00Z",
-          "timeZone": "Europe/London"
-        },
-        "status": "confirmed",
-        "location": "Tottenham Hotspur Stadium, London",
-        "description": "Premier League | Matchweek 14 | Watch live on UK - Sky Sports"
-      },
-      {
         "summary": "Arsenal vs Real Madrid (H)",
         "start": {
           "dateTime": "2026-12-09T20:00:00Z",
@@ -1881,6 +1892,20 @@
         "status": "confirmed",
         "location": "MKM Stadium, Hull",
         "description": "Premier League | Matchweek 21 | Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com"
+      },
+      {
+        "summary": "Real Betis vs Arsenal (A)",
+        "start": {
+          "dateTime": "2027-01-20T20:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2027-01-20T22:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed",
+        "location": "Estadio La Cartuja de Sevilla, Sevilla",
+        "description": "UEFA Champions League | Matchweek 7 | TV: Check local guides. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com"
       }
     ]
   };
@@ -1919,15 +1944,12 @@
      date — if today isn't in the map, it falls back to '' (nothing planned)
      rather than showing a stale day. */
   var WEEK_MEAL_PLAN = {
-    "2026-12-06": { meal: "Butternut squash, chickpea & spinach curry", note: "Humber County hockey tournament 10am-12pm (finish time still TBC) \u2014 free for the rest of the day, so a good one to batch-cook extra for Tuesday's Hull hockey training night." },
     "2026-12-07": { meal: "Creamy salmon & pea pasta", note: "Free evening, nothing on for tea." },
     "2026-12-08": { meal: "Reheat: Sunday's butternut squash, chickpea & spinach curry with rice", note: "Hull hockey training 6-7pm (Hymers College) plus travel \u2014 tea ready for whoever's not driving, kept warm for the rest." },
     "2026-12-09": { meal: "Fish finger pitta pockets with slaw", note: "Hockey Academy Night 6:15-7:45pm (The Lindum) \u2014 air fryer gets tea done fast either side of the run." },
-    "2026-12-10": { meal: "Creamy mushroom & leek risotto", note: "Free evening, nothing on for tea \u2014 a relaxed one to round off the week." },
-    "2026-12-11": { meal: "", note: "" },
-    "2026-12-12": { meal: "", note: "" }
+    "2026-12-10": { meal: "Creamy mushroom & leek risotto", note: "Free evening, nothing on for tea \u2014 a relaxed one to round off the week." }
   };
-  var WEEK_MEAL_PLAN_UPDATED = '2026-12-06T15:06:19Z';
+  var WEEK_MEAL_PLAN_UPDATED = '2026-12-07T07:06:15Z';
 
   var TEA_TONIGHT = (function(){
     var todayISO = ymdLocal(new Date());

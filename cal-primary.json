@@ -1,19 +1,6 @@
 {
  "events": [
   {
-   "summary": "Francis - Humber County U13 Hockey Tournament",
-   "start": {
-    "dateTime": "2026-12-06T10:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-06T12:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Francis: Pay Lincolnshire Music guitar invoice (£240.35) - due by 7 Dec",
    "start": {
     "date": "2026-12-07"
