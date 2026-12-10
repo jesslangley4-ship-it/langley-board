@@ -1,21 +1,6 @@
 {
  "events": [
   {
-   "summary": "Arsenal vs Real Madrid (H)",
-   "start": {
-    "dateTime": "2026-12-09T20:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-09T22:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "Emirates Stadium, London",
-   "eventType": "DEFAULT",
-   "description": "UEFA Champions League | Matchweek 6 | TV: Check local guides. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARS"
-  },
-  {
    "summary": "Everton Women vs Arsenal Women (A)",
    "start": {
     "dateTime": "2026-12-11T19:00:00Z",
@@ -209,6 +194,21 @@
    "location": "Emirates Stadium, London",
    "eventType": "DEFAULT",
    "description": "Barclays WSL | Join in @ArsenalFCW"
+  },
+  {
+   "summary": "Arsenal vs Newcastle United (H)",
+   "start": {
+    "dateTime": "2027-01-23T17:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-23T19:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Emirates Stadium, London",
+   "eventType": "DEFAULT",
+   "description": "Premier League | Matchweek 22 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSNEW"
   }
  ]
 }

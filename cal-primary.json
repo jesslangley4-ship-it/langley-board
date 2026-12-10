@@ -1,20 +1,6 @@
 {
  "events": [
   {
-   "summary": "Francis - Hockey Academy Night (U10/U12)",
-   "start": {
-    "dateTime": "2026-12-09T18:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-09T19:45:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "The Lindum",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Francis: Christmas Jumper Day",
    "start": {
     "date": "2026-12-10"
@@ -295,6 +281,20 @@
    "eventType": "DEFAULT"
   },
   {
+   "summary": "LINCOLN: Disney's Hexed free cinema screening: 20th December 0930hrs",
+   "start": {
+    "dateTime": "2026-12-20T09:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2026-12-20T10:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Brayford Wharf NorthLincolnLN1 1YS, Lincoln, England LN1 1YS",
+   "eventType": "FROM_GMAIL"
+  },
+  {
    "summary": "Mathilda: Allegro Gymnastics Christmas Party",
    "start": {
     "dateTime": "2026-12-20T14:00:00Z",
@@ -399,6 +399,20 @@
     "timeZone": "Europe/London"
    },
    "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis - Hockey Academy Night (U10/U12)",
+   "start": {
+    "dateTime": "2026-12-30T18:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2026-12-30T19:45:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "The Lindum",
    "eventType": "DEFAULT"
   }
  ]
