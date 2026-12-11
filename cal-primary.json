@@ -1,17 +1,6 @@
 {
  "events": [
   {
-   "summary": "Francis: Christmas Jumper Day",
-   "start": {
-    "date": "2026-12-10"
-   },
-   "end": {
-    "date": "2026-12-11"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Jess in office",
    "start": {
     "date": "2026-12-11"

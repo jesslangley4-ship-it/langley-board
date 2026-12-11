@@ -13,17 +13,6 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Holy Mountain",
-   "start": {
-    "date": "2026-12-10"
-   },
-   "end": {
-    "date": "2026-12-11"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Austin Dinner",
    "start": {
     "dateTime": "2026-12-12T14:00:00Z",

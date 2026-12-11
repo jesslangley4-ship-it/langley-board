@@ -28,7 +28,7 @@
    "status": "confirmed",
    "location": "Emirates Stadium, London",
    "eventType": "DEFAULT",
-   "description": "Premier League | Matchweek 15 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSBOU"
+   "description": "Premier League | Matchweek 15 | Watch live on UK - Sky Sports | BBC Radio 5 Live. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSBOU"
   },
   {
    "summary": "Inter Women vs Arsenal Women (A) | UEFA Women's Champions League",
@@ -209,6 +209,21 @@
    "location": "Emirates Stadium, London",
    "eventType": "DEFAULT",
    "description": "Premier League | Matchweek 22 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSNEW"
+  },
+  {
+   "summary": "London City Lionesses Women vs Arsenal Women (A)",
+   "start": {
+    "dateTime": "2027-01-24T14:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-24T16:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Copperjax Community Stadium, Bromley",
+   "eventType": "DEFAULT",
+   "description": "Barclays WSL | Join in @ArsenalFCW"
   }
  ]
 }
