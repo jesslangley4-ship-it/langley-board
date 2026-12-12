@@ -4,11 +4,11 @@
    "summary": "Arsenal vs Bournemouth (H)",
    "start": {
     "dateTime": "2026-12-13T14:00:00Z",
-    "timeZone": "Europe/London"
+    "timeZone": "UTC"
    },
    "end": {
     "dateTime": "2026-12-13T16:00:00Z",
-    "timeZone": "Europe/London"
+    "timeZone": "UTC"
    },
    "status": "confirmed",
    "location": "Emirates Stadium, London",
