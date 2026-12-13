@@ -13,20 +13,6 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Austin Dinner",
-   "start": {
-    "dateTime": "2026-12-12T14:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-12T15:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "colorId": "4",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Back in Camp",
    "start": {
     "date": "2026-12-17"
