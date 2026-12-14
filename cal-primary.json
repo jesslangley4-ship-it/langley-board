@@ -207,6 +207,18 @@
    "eventType": "DEFAULT"
   },
   {
+   "summary": "See Pete for Birthday",
+   "start": {
+    "date": "2026-12-22"
+   },
+   "end": {
+    "date": "2026-12-23"
+   },
+   "status": "confirmed",
+   "colorId": "4",
+   "eventType": "DEFAULT"
+  },
+  {
    "summary": "Nursery closed for Christmas (date to be confirmed)",
    "start": {
     "date": "2026-12-23"
