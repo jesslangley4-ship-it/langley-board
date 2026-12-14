@@ -1,21 +1,6 @@
 {
  "events": [
   {
-   "summary": "Arsenal vs Bournemouth (H)",
-   "start": {
-    "dateTime": "2026-12-13T14:00:00Z",
-    "timeZone": "UTC"
-   },
-   "end": {
-    "dateTime": "2026-12-13T16:00:00Z",
-    "timeZone": "UTC"
-   },
-   "status": "confirmed",
-   "location": "Emirates Stadium, London",
-   "eventType": "DEFAULT",
-   "description": "Premier League | Matchweek 15 | Watch live on UK - Sky Sports | BBC Radio 5 Live. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSBOU"
-  },
-  {
    "summary": "Inter Women vs Arsenal Women (A) | UEFA Women's Champions League",
    "start": {
     "dateTime": "2026-12-16T20:00:00Z",
@@ -209,6 +194,21 @@
    "location": "Copperjax Community Stadium, Bromley",
    "eventType": "DEFAULT",
    "description": "Barclays WSL | Join in @ArsenalFCW"
+  },
+  {
+   "summary": "Arsenal vs Sabah (H)",
+   "start": {
+    "dateTime": "2027-01-27T20:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-27T22:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Emirates Stadium, London",
+   "eventType": "DEFAULT",
+   "description": "UEFA Champions League | Matchweek 8 | TV: Check local guides. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARS"
   }
  ]
 }
