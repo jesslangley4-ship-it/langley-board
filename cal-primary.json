@@ -1,47 +1,6 @@
 {
  "events": [
   {
-   "summary": "Nursery Christmas Dinner (12pm) – nursery closes 5:30pm today",
-   "start": {
-    "dateTime": "2026-12-15T12:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-15T13:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Pre-school Christmas Nativity – St Andrews Church (Mathilda, 2027 leaver)",
-   "start": {
-    "dateTime": "2026-12-15T18:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-15T18:30:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "colorId": "4",
-   "location": "St Andrews Church",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Francis: QEHS Evening Christmas Concert",
-   "start": {
-    "dateTime": "2026-12-15T18:30:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-15T20:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Nursery Christmas Party",
    "start": {
     "date": "2026-12-16"
@@ -363,6 +322,17 @@
    "end": {
     "dateTime": "2027-01-04T08:00:00Z",
     "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Nursery reopens / funding returns",
+   "start": {
+    "date": "2027-01-05"
+   },
+   "end": {
+    "date": "2027-01-06"
    },
    "status": "confirmed",
    "eventType": "DEFAULT"
