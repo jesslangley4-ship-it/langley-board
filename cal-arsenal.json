@@ -1,21 +1,6 @@
 {
  "events": [
   {
-   "summary": "Inter Women vs Arsenal Women (A) | UEFA Women's Champions League",
-   "start": {
-    "dateTime": "2026-12-16T20:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-16T22:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "Brianteo, Monza",
-   "eventType": "DEFAULT",
-   "description": "UEFA Women's Champions League | Join in @ArsenalFCW"
-  },
-  {
    "summary": "Charlton Athletic Women vs Arsenal Women (A)",
    "start": {
     "dateTime": "2026-12-20T12:00:00Z",
@@ -224,6 +209,21 @@
    "location": "Emirates Stadium, London",
    "eventType": "DEFAULT",
    "description": "UEFA Champions League | Matchweek 8 | TV: Check local guides. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARS"
+  },
+  {
+   "summary": "Arsenal Women vs Manchester City Women (H)",
+   "start": {
+    "dateTime": "2027-01-30T12:45:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-30T14:45:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Emirates Stadium, London",
+   "eventType": "DEFAULT",
+   "description": "Barclays WSL | Join in @ArsenalFCW"
   }
  ]
 }
