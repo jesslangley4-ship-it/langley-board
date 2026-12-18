@@ -224,6 +224,21 @@
    "location": "Emirates Stadium, London",
    "eventType": "DEFAULT",
    "description": "Barclays WSL | Join in @ArsenalFCW"
+  },
+  {
+   "summary": "Manchester City vs Arsenal (A)",
+   "start": {
+    "dateTime": "2027-01-31T16:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-31T18:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Etihad Stadium, Manchester",
+   "eventType": "DEFAULT",
+   "description": "Premier League | Matchweek 23 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #MCIARS"
   }
  ]
 }

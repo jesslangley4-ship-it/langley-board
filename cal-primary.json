@@ -1,20 +1,6 @@
 {
  "events": [
   {
-   "summary": "Francis: Guitar lesson (rescheduled - tutor running late)",
-   "start": {
-    "dateTime": "2026-12-17T13:35:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-17T14:05:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "QEHS, Gainsborough",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Francis: Civvies Day (non-uniform) + Talent Shows",
    "start": {
     "date": "2026-12-18"
@@ -292,7 +278,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Noah's birthday",
+   "summary": "Noah’s birthday",
    "start": {
     "date": "2027-01-03"
    },
