@@ -4,11 +4,11 @@
    "summary": "Charlton Athletic Women vs Arsenal Women (A)",
    "start": {
     "dateTime": "2026-12-20T12:00:00Z",
-    "timeZone": "Europe/London"
+    "timeZone": "UTC"
    },
    "end": {
     "dateTime": "2026-12-20T14:00:00Z",
-    "timeZone": "Europe/London"
+    "timeZone": "UTC"
    },
    "status": "confirmed",
    "location": "The Valley, London",
@@ -19,11 +19,11 @@
    "summary": "Arsenal vs Manchester United (H)",
    "start": {
     "dateTime": "2026-12-20T16:30:00Z",
-    "timeZone": "Europe/London"
+    "timeZone": "UTC"
    },
    "end": {
     "dateTime": "2026-12-20T18:30:00Z",
-    "timeZone": "Europe/London"
+    "timeZone": "UTC"
    },
    "status": "confirmed",
    "location": "Emirates Stadium, London",
