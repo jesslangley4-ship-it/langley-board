@@ -940,18 +940,8 @@
      The board reads this instead of calling window.claude / MCP, so it renders
      on a plain browser (the kitchen Raspberry Pi) with no Claude login. */
   var BAKED = {
-    "generatedISO": "2026-12-19T15:04:50.627Z",
+    "generatedISO": "2026-12-20T07:05:02.106Z",
     "primary": [
-      {
-        "summary": "Stockeld Park with Cravens",
-        "start": {
-          "date": "2026-12-19"
-        },
-        "end": {
-          "date": "2026-12-20"
-        },
-        "status": "confirmed"
-      },
       {
         "summary": "QEHS: Christmas holidays (school closed)",
         "start": {
@@ -961,19 +951,6 @@
           "date": "2027-01-05"
         },
         "status": "confirmed"
-      },
-      {
-        "summary": "Francis - Hockey U10/U12 Open Session",
-        "start": {
-          "dateTime": "2026-12-19T09:15:00Z",
-          "timeZone": "Europe/London"
-        },
-        "end": {
-          "dateTime": "2026-12-19T10:15:00Z",
-          "timeZone": "Europe/London"
-        },
-        "status": "confirmed",
-        "location": "The Lindum"
       },
       {
         "summary": "LINCOLN: Disney's Hexed free cinema screening: 20th December 0930hrs",
@@ -1113,16 +1090,6 @@
     ],
     "familyTicker": [
       {
-        "summary": "Stockeld Park with Cravens",
-        "start": {
-          "date": "2026-12-19"
-        },
-        "end": {
-          "date": "2026-12-20"
-        },
-        "status": "confirmed"
-      },
-      {
         "summary": "QEHS: Christmas holidays (school closed)",
         "start": {
           "date": "2026-12-19"
@@ -1131,19 +1098,6 @@
           "date": "2027-01-05"
         },
         "status": "confirmed"
-      },
-      {
-        "summary": "Francis - Hockey U10/U12 Open Session",
-        "start": {
-          "dateTime": "2026-12-19T09:15:00Z",
-          "timeZone": "Europe/London"
-        },
-        "end": {
-          "dateTime": "2026-12-19T10:15:00Z",
-          "timeZone": "Europe/London"
-        },
-        "status": "confirmed",
-        "location": "The Lindum"
       },
       {
         "summary": "LINCOLN: Disney's Hexed free cinema screening: 20th December 0930hrs",
@@ -1343,6 +1297,16 @@
         "status": "confirmed"
       },
       {
+        "summary": "Mathilda: Happy Days Nursery reopens (closed Christmas/New Year week)",
+        "start": {
+          "date": "2027-01-04"
+        },
+        "end": {
+          "date": "2027-01-05"
+        },
+        "status": "confirmed"
+      },
+      {
         "summary": "Water the plants",
         "start": {
           "dateTime": "2027-01-04T08:00:00Z",
@@ -1412,6 +1376,32 @@
         },
         "status": "confirmed",
         "location": "Emmerson Pool Hire"
+      },
+      {
+        "summary": "Francis - Hockey U10/U12 Open Session",
+        "start": {
+          "dateTime": "2027-01-09T09:15:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2027-01-09T10:15:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed",
+        "location": "The Lindum"
+      },
+      {
+        "summary": "Francis: Lindum Hockey vs Barnsley (Away)",
+        "start": {
+          "dateTime": "2027-01-09T12:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2027-01-09T13:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed",
+        "location": "Darton Academy, S75 5EF"
       }
     ],
     "alex": [
@@ -1630,7 +1620,7 @@
         },
         "status": "confirmed",
         "location": "Emirates Stadium, London",
-        "description": "Premier League | Matchweek 22 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com"
+        "description": "Premier League | Matchweek 23 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com"
       },
       {
         "summary": "Arsenal vs Sabah (H)",
@@ -1672,7 +1662,7 @@
         },
         "status": "confirmed",
         "location": "Etihad Stadium, Manchester",
-        "description": "Premier League | Matchweek 23 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com"
+        "description": "Premier League | Matchweek 23"
       }
     ]
   };
@@ -1711,15 +1701,15 @@
      date — if today isn't in the map, it falls back to '' (nothing planned)
      rather than showing a stale day. */
   var WEEK_MEAL_PLAN = {
-    "2026-12-19": { meal: "Slow-cooker beef, potato & root veg stew with greens", note: "This week's one meat night. Hockey open session 9:15-10:15am, then Stockeld Park with the Cravens for the day \u2014 slow cooker on by 10:30am before you head off so tea's ready whenever you're all back." },
     "2026-12-20": { meal: "Sweet potato & spinach dhal with rice", note: "Cinema trip to Lincoln this morning, then Mathilda's gymnastics Christmas party 2-3pm \u2014 free after that, so a good evening to batch-cook extra for Wednesday, when Jess's work meal clashes with Francis's Hockey Academy Night." },
     "2026-12-21": { meal: "Garlic & tomato prawn pasta", note: "Free evening, nothing on for tea." },
     "2026-12-22": { meal: "Creamy mushroom & butter bean stroganoff with rice", note: "Jess seeing Pete for his birthday today \u2014 a quiet, easy one for the rest of you this evening." },
     "2026-12-23": { meal: "Reheat: Sunday's sweet potato & spinach dhal with rice", note: "Busy one \u2014 Jess's work meal 6-7pm clashes with Francis's Hockey Academy Night 6:15-7:45pm (The Lindum). Alex gets tea on from Sunday's batch while you're both out, kept warm for whoever's back last." },
     "2026-12-24": { meal: "Baked salmon & new potatoes", note: "Christmas Eve \u2014 nothing else on, so a relaxed, familiar tea ahead of the big day tomorrow." },
-    "2026-12-25": { meal: "", note: "" }
+    "2026-12-25": { meal: "", note: "" },
+    "2026-12-26": { meal: "", note: "" }
   };
-  var WEEK_MEAL_PLAN_UPDATED = '2026-12-19T15:04:46Z';
+  var WEEK_MEAL_PLAN_UPDATED = '2026-12-20T07:04:57Z';
 
   var TEA_TONIGHT = (function(){
     var todayISO = ymdLocal(new Date());

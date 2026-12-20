@@ -1,17 +1,6 @@
 {
  "events": [
   {
-   "summary": "Stockeld Park with Cravens",
-   "start": {
-    "date": "2026-12-19"
-   },
-   "end": {
-    "date": "2026-12-20"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "QEHS: Christmas holidays (school closed)",
    "start": {
     "date": "2026-12-19"
@@ -20,20 +9,6 @@
     "date": "2027-01-05"
    },
    "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Francis - Hockey U10/U12 Open Session",
-   "start": {
-    "dateTime": "2026-12-19T09:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-19T10:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "The Lindum",
    "eventType": "DEFAULT"
   },
   {
@@ -250,6 +225,17 @@
    "eventType": "DEFAULT"
   },
   {
+   "summary": "Mathilda: Happy Days Nursery reopens (closed Christmas/New Year week)",
+   "start": {
+    "date": "2027-01-04"
+   },
+   "end": {
+    "date": "2027-01-05"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
    "summary": "Water the plants",
    "start": {
     "dateTime": "2027-01-04T08:00:00Z",
@@ -324,6 +310,34 @@
    },
    "status": "confirmed",
    "location": "Emmerson Pool Hire",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis - Hockey U10/U12 Open Session",
+   "start": {
+    "dateTime": "2027-01-09T09:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-09T10:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "The Lindum",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis: Lindum Hockey vs Barnsley (Away)",
+   "start": {
+    "dateTime": "2027-01-09T12:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-09T13:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Darton Academy, S75 5EF",
    "eventType": "DEFAULT"
   }
  ]
