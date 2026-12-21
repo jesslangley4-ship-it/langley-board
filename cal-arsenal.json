@@ -1,36 +1,6 @@
 {
  "events": [
   {
-   "summary": "Charlton Athletic Women vs Arsenal Women (A)",
-   "start": {
-    "dateTime": "2026-12-20T12:00:00Z",
-    "timeZone": "UTC"
-   },
-   "end": {
-    "dateTime": "2026-12-20T14:00:00Z",
-    "timeZone": "UTC"
-   },
-   "status": "confirmed",
-   "location": "The Valley, London",
-   "eventType": "DEFAULT",
-   "description": "Barclays WSL | Join in @ArsenalFCW"
-  },
-  {
-   "summary": "Arsenal vs Manchester United (H)",
-   "start": {
-    "dateTime": "2026-12-20T16:30:00Z",
-    "timeZone": "UTC"
-   },
-   "end": {
-    "dateTime": "2026-12-20T18:30:00Z",
-    "timeZone": "UTC"
-   },
-   "status": "confirmed",
-   "location": "Emirates Stadium, London",
-   "eventType": "DEFAULT",
-   "description": "Premier League | Matchweek 16 | Watch live on UK - Sky Sports | BBC Radio 5 Live. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSMUN"
-  },
-  {
    "summary": "Crystal Palace vs Arsenal (A)",
    "start": {
     "dateTime": "2026-12-27T19:00:00Z",
