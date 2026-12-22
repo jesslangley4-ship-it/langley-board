@@ -209,6 +209,21 @@
    "location": "Etihad Stadium, Manchester",
    "eventType": "DEFAULT",
    "description": "Premier League | Matchweek 23 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #MCIARS"
+  },
+  {
+   "summary": "Paris SG Women vs Arsenal Women (A) | UEFA Women's Champions League",
+   "start": {
+    "dateTime": "2027-02-04T20:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-02-04T22:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Parc des Princes, Paris",
+   "eventType": "DEFAULT",
+   "description": "UEFA Women's Champions League | Join in @ArsenalFCW"
   }
  ]
 }

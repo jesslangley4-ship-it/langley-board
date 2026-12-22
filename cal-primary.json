@@ -12,19 +12,6 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Water the plants",
-   "start": {
-    "dateTime": "2026-12-21T08:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-21T08:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "See Pete for Birthday",
    "start": {
     "date": "2026-12-22"
@@ -130,6 +117,17 @@
    "eventType": "DEFAULT"
   },
   {
+   "summary": "J & L and kids coming over",
+   "start": {
+    "date": "2026-12-29"
+   },
+   "end": {
+    "date": "2026-12-30"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
    "summary": "Francis - Hockey Academy Night (U10/U12)",
    "start": {
     "dateTime": "2026-12-30T18:15:00Z",
@@ -186,7 +184,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Noah's birthday",
+   "summary": "Noah’s birthday",
    "start": {
     "date": "2027-01-03"
    },
@@ -246,7 +244,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Ruby's birthday",
+   "summary": "Ruby’s birthday",
    "start": {
     "date": "2027-01-08"
    },
@@ -310,6 +308,19 @@
    },
    "status": "confirmed",
    "location": "Darton Academy, S75 5EF",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Water the plants",
+   "start": {
+    "dateTime": "2027-01-11T08:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-11T08:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
    "eventType": "DEFAULT"
   }
  ]
