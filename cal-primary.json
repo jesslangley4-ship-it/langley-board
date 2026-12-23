@@ -12,18 +12,6 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "See Pete for Birthday",
-   "start": {
-    "date": "2026-12-22"
-   },
-   "end": {
-    "date": "2026-12-23"
-   },
-   "status": "confirmed",
-   "colorId": "4",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Nursery closed for Christmas (date to be confirmed)",
    "start": {
     "date": "2026-12-23"
@@ -184,7 +172,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Noah's birthday",
+   "summary": "Noah’s birthday",
    "start": {
     "date": "2027-01-03"
    },
@@ -244,7 +232,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Ruby's birthday",
+   "summary": "Ruby’s birthday",
    "start": {
     "date": "2027-01-08"
    },
@@ -319,6 +307,17 @@
    "end": {
     "dateTime": "2027-01-11T08:00:00Z",
     "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Maggie’s birthday",
+   "start": {
+    "date": "2027-01-12"
+   },
+   "end": {
+    "date": "2027-01-13"
    },
    "status": "confirmed",
    "eventType": "DEFAULT"
