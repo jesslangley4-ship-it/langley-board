@@ -12,44 +12,6 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Nursery closed for Christmas (date to be confirmed)",
-   "start": {
-    "date": "2026-12-23"
-   },
-   "end": {
-    "date": "2026-12-24"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Jess work meal",
-   "start": {
-    "dateTime": "2026-12-23T18:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-23T19:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
-   "summary": "Francis - Hockey Academy Night (U10/U12)",
-   "start": {
-    "dateTime": "2026-12-23T18:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-23T19:45:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "The Lindum",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Gymnastics",
    "start": {
     "dateTime": "2026-12-25T09:30:00Z",
@@ -172,7 +134,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Noah's birthday",
+   "summary": "Noah’s birthday",
    "start": {
     "date": "2027-01-03"
    },
@@ -232,7 +194,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Ruby's birthday",
+   "summary": "Ruby’s birthday",
    "start": {
     "date": "2027-01-08"
    },
@@ -312,7 +274,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Maggie's birthday",
+   "summary": "Maggie’s birthday",
    "start": {
     "date": "2027-01-12"
    },
@@ -320,6 +282,20 @@
     "date": "2027-01-13"
    },
    "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis - Hockey Academy Night (U10/U12)",
+   "start": {
+    "dateTime": "2027-01-13T18:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-13T19:45:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "The Lindum",
    "eventType": "DEFAULT"
   }
  ]
