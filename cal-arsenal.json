@@ -224,6 +224,36 @@
    "location": "Parc des Princes, Paris",
    "eventType": "DEFAULT",
    "description": "UEFA Women's Champions League | Join in @ArsenalFCW"
+  },
+  {
+   "summary": "Birmingham City Women vs Arsenal Women (A)",
+   "start": {
+    "dateTime": "2027-02-07T14:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-02-07T16:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "St. Andrew's @ Knighthead Park, Birmingham",
+   "eventType": "DEFAULT",
+   "description": "Barclays WSL | Join in @ArsenalFCW"
+  },
+  {
+   "summary": "Arsenal vs Liverpool (H)",
+   "start": {
+    "dateTime": "2027-02-07T16:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-02-07T18:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Emirates Stadium, London",
+   "eventType": "DEFAULT",
+   "description": "Premier League | Matchweek 24 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSLIV"
   }
  ]
 }
