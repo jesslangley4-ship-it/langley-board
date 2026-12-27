@@ -12,20 +12,6 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Francis - Hockey U10/U12 Open Session",
-   "start": {
-    "dateTime": "2026-12-26T09:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-26T10:15:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "location": "The Lindum",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "Water the plants",
    "start": {
     "dateTime": "2026-12-28T08:00:00Z",
@@ -307,6 +293,45 @@
    },
    "status": "confirmed",
    "location": "Emmerson Pool Hire",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Mathilda: School place application deadline reminder",
+   "start": {
+    "date": "2027-01-16"
+   },
+   "end": {
+    "date": "2027-01-17"
+   },
+   "status": "confirmed",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis - Hockey U10/U12 Open Session",
+   "start": {
+    "dateTime": "2027-01-16T09:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-16T10:15:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "The Lindum",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Francis: Lindum Hockey vs Slazengers (Away)",
+   "start": {
+    "dateTime": "2027-01-16T16:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-16T17:30:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Slazenger Hockey Club, WF4 5BH",
    "eventType": "DEFAULT"
   }
  ]
