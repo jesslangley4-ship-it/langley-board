@@ -92,7 +92,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Noah’s birthday",
+   "summary": "Noah's birthday",
    "start": {
     "date": "2027-01-03"
    },
@@ -152,7 +152,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Ruby’s birthday",
+   "summary": "Ruby's birthday",
    "start": {
     "date": "2027-01-08"
    },
@@ -219,6 +219,20 @@
    "eventType": "DEFAULT"
   },
   {
+   "summary": "Francis: Hull Hockey U12 Boys Fixture (Away vs YYHL) - confirm availability",
+   "start": {
+    "dateTime": "2027-01-10T10:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-10T11:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Away - venue TBC",
+   "eventType": "DEFAULT"
+  },
+  {
    "summary": "Water the plants",
    "start": {
     "dateTime": "2027-01-11T08:00:00Z",
@@ -232,7 +246,7 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Maggie’s birthday",
+   "summary": "Maggie's birthday",
    "start": {
     "date": "2027-01-12"
    },
