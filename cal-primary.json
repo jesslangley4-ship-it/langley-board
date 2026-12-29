@@ -12,19 +12,6 @@
    "eventType": "DEFAULT"
   },
   {
-   "summary": "Water the plants",
-   "start": {
-    "dateTime": "2026-12-28T08:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "end": {
-    "dateTime": "2026-12-28T08:00:00Z",
-    "timeZone": "Europe/London"
-   },
-   "status": "confirmed",
-   "eventType": "DEFAULT"
-  },
-  {
    "summary": "J & L and kids coming over",
    "start": {
     "date": "2026-12-29"
@@ -346,6 +333,19 @@
    },
    "status": "confirmed",
    "location": "Slazenger Hockey Club, WF4 5BH",
+   "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Water the plants",
+   "start": {
+    "dateTime": "2027-01-18T08:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-01-18T08:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
    "eventType": "DEFAULT"
   }
  ]

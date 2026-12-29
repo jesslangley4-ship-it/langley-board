@@ -4,11 +4,11 @@
    "summary": "Fulham vs Arsenal (A)",
    "start": {
     "dateTime": "2026-12-30T19:30:00Z",
-    "timeZone": "Europe/London"
+    "timeZone": "UTC"
    },
    "end": {
     "dateTime": "2026-12-30T21:30:00Z",
-    "timeZone": "Europe/London"
+    "timeZone": "UTC"
    },
    "status": "confirmed",
    "location": "Craven Cottage, London",
@@ -239,6 +239,36 @@
    "location": "Emirates Stadium, London",
    "eventType": "DEFAULT",
    "description": "Premier League | Matchweek 24 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #ARSLIV"
+  },
+  {
+   "summary": "Ipswich Town vs Arsenal (A)",
+   "start": {
+    "dateTime": "2027-02-11T20:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-02-11T22:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Portman Road, Ipswich",
+   "eventType": "DEFAULT",
+   "description": "Premier League | Matchweek 25 | Watch live on UK - TNT Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com | Join In #IPSARS"
+  },
+  {
+   "summary": "Arsenal Women vs Paris SG Women (H) | UEFA Women's Champions League",
+   "start": {
+    "dateTime": "2027-02-11T20:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "end": {
+    "dateTime": "2027-02-11T22:00:00Z",
+    "timeZone": "Europe/London"
+   },
+   "status": "confirmed",
+   "location": "Meadow Park, Borehamwood",
+   "eventType": "DEFAULT",
+   "description": "UEFA Women's Champions League | Join in @ArsenalFCW"
   }
  ]
 }

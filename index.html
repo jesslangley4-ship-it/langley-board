@@ -940,7 +940,7 @@
      The board reads this instead of calling window.claude / MCP, so it renders
      on a plain browser (the kitchen Raspberry Pi) with no Claude login. */
   var BAKED = {
-    "generatedISO": "2026-12-28T16:04:59.831Z",
+    "generatedISO": "2026-12-29T08:06:48.728Z",
     "primary": [
       {
         "summary": "QEHS: Christmas holidays (school closed)",
@@ -949,18 +949,6 @@
         },
         "end": {
           "date": "2027-01-05"
-        },
-        "status": "confirmed"
-      },
-      {
-        "summary": "Water the plants",
-        "start": {
-          "dateTime": "2026-12-28T08:00:00Z",
-          "timeZone": "Europe/London"
-        },
-        "end": {
-          "dateTime": "2026-12-28T08:00:00Z",
-          "timeZone": "Europe/London"
         },
         "status": "confirmed"
       },
@@ -1067,6 +1055,19 @@
           "date": "2027-01-06"
         },
         "status": "confirmed"
+      },
+      {
+        "summary": "Francis - Hockey Academy Night (U10/U12)",
+        "start": {
+          "dateTime": "2027-01-06T18:15:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2027-01-06T19:45:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed",
+        "location": "The Lindum"
       }
     ],
     "familyTicker": [
@@ -1077,18 +1078,6 @@
         },
         "end": {
           "date": "2027-01-05"
-        },
-        "status": "confirmed"
-      },
-      {
-        "summary": "Water the plants",
-        "start": {
-          "dateTime": "2026-12-28T08:00:00Z",
-          "timeZone": "Europe/London"
-        },
-        "end": {
-          "dateTime": "2026-12-28T08:00:00Z",
-          "timeZone": "Europe/London"
         },
         "status": "confirmed"
       },
@@ -1390,6 +1379,18 @@
         },
         "status": "confirmed",
         "location": "Slazenger Hockey Club, WF4 5BH"
+      },
+      {
+        "summary": "Water the plants",
+        "start": {
+          "dateTime": "2027-01-18T08:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2027-01-18T08:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed"
       }
     ],
     "alex": [
@@ -1432,11 +1433,11 @@
         "summary": "Fulham vs Arsenal (A)",
         "start": {
           "dateTime": "2026-12-30T19:30:00Z",
-          "timeZone": "Europe/London"
+          "timeZone": "UTC"
         },
         "end": {
           "dateTime": "2026-12-30T21:30:00Z",
-          "timeZone": "Europe/London"
+          "timeZone": "UTC"
         },
         "status": "confirmed",
         "location": "Craven Cottage, London",
@@ -1651,6 +1652,34 @@
         "status": "confirmed",
         "location": "Emirates Stadium, London",
         "description": "Premier League | Matchweek 24 | Watch live on UK - Sky Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com"
+      },
+      {
+        "summary": "Ipswich Town vs Arsenal (A)",
+        "start": {
+          "dateTime": "2027-02-11T20:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2027-02-11T22:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed",
+        "location": "Portman Road, Ipswich",
+        "description": "Premier League | Matchweek 25 | Watch live on UK - TNT Sports. Join us for analysis and live commentary in The Breakdown Live on the Arsenal App and Arsenal.com"
+      },
+      {
+        "summary": "Arsenal Women vs Paris SG Women (H) | UEFA Women's Champions League",
+        "start": {
+          "dateTime": "2027-02-11T20:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "end": {
+          "dateTime": "2027-02-11T22:00:00Z",
+          "timeZone": "Europe/London"
+        },
+        "status": "confirmed",
+        "location": "Meadow Park, Borehamwood",
+        "description": "UEFA Women's Champions League | Join in @ArsenalFCW"
       }
     ]
   };
@@ -1689,12 +1718,11 @@
      date — if today isn't in the map, it falls back to '' (nothing planned)
      rather than showing a stale day. */
   var WEEK_MEAL_PLAN = {
-    "2026-12-28": { meal: "Butternut squash, chickpea & spinach curry", note: "Free evening \u2014 a new curry from the favourites list to try." },
     "2026-12-29": { meal: "Veggie pizza night", note: "J & L and the kids are coming over today \u2014 build-your-own pizzas are easy to scale up and fun for a bigger table of children. Count heads in the morning to know how many bases to get out." },
     "2026-12-30": { meal: "Reheat: Boxing Day's veggie lasagne with garlic bread", note: "Hockey Academy Night 6:15-7:45pm (The Lindum) \u2014 tonight's tea comes straight from Boxing Day's batch, ready for whoever's not driving and kept warm for the rest." },
     "2026-12-31": { meal: "Mediterranean baked cod with cherry tomatoes, olives & couscous", note: "New Year's Eve, nothing on for tea tonight \u2014 a slightly festive fish dish to see out the year." }
   };
-  var WEEK_MEAL_PLAN_UPDATED = '2026-12-28T16:04:56Z';
+  var WEEK_MEAL_PLAN_UPDATED = '2026-12-29T08:06:45Z';
 
   var TEA_TONIGHT = (function(){
     var todayISO = ymdLocal(new Date());
