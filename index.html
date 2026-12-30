@@ -940,7 +940,7 @@
      The board reads this instead of calling window.claude / MCP, so it renders
      on a plain browser (the kitchen Raspberry Pi) with no Claude login. */
   var BAKED = {
-    "generatedISO": "2026-12-29T16:05:17.910Z",
+    "generatedISO": "2026-12-30T08:05:25.448Z",
     "primary": [
       {
         "summary": "QEHS: Christmas holidays (school closed)",
@@ -949,16 +949,6 @@
         },
         "end": {
           "date": "2027-01-05"
-        },
-        "status": "confirmed"
-      },
-      {
-        "summary": "J & L and kids coming over",
-        "start": {
-          "date": "2026-12-29"
-        },
-        "end": {
-          "date": "2026-12-30"
         },
         "status": "confirmed"
       },
@@ -1069,6 +1059,16 @@
         },
         "status": "confirmed",
         "location": "The Lindum"
+      },
+      {
+        "summary": "Ruby’s birthday",
+        "start": {
+          "date": "2027-01-08"
+        },
+        "end": {
+          "date": "2027-01-09"
+        },
+        "status": "confirmed"
       }
     ],
     "familyTicker": [
@@ -1079,16 +1079,6 @@
         },
         "end": {
           "date": "2027-01-05"
-        },
-        "status": "confirmed"
-      },
-      {
-        "summary": "J & L and kids coming over",
-        "start": {
-          "date": "2026-12-29"
-        },
-        "end": {
-          "date": "2026-12-30"
         },
         "status": "confirmed"
       },
@@ -1720,15 +1710,10 @@
      date — if today isn't in the map, it falls back to '' (nothing planned)
      rather than showing a stale day. */
   var WEEK_MEAL_PLAN = {
-    "2026-12-29": { meal: "Veggie pizza night", note: "J & L and the kids are coming over today \u2014 build-your-own pizzas are easy to scale up and fun for a bigger table of children. Count heads in the morning to know how many bases to get out." },
     "2026-12-30": { meal: "Reheat: Boxing Day's veggie lasagne with garlic bread", note: "Hockey Academy Night 6:15-7:45pm (The Lindum) \u2014 tonight's tea comes straight from Boxing Day's batch, ready for whoever's not driving and kept warm for the rest." },
-    "2026-12-31": { meal: "Mediterranean baked cod with cherry tomatoes, olives & couscous", note: "New Year's Eve, nothing on for tea tonight \u2014 a slightly festive fish dish to see out the year." },
-    "2027-01-01": { meal: "", note: "" },
-    "2027-01-02": { meal: "", note: "" },
-    "2027-01-03": { meal: "", note: "" },
-    "2027-01-04": { meal: "", note: "" }
+    "2026-12-31": { meal: "Mediterranean baked cod with cherry tomatoes, olives & couscous", note: "New Year's Eve, nothing on for tea tonight \u2014 a slightly festive fish dish to see out the year." }
   };
-  var WEEK_MEAL_PLAN_UPDATED = '2026-12-29T16:05:14Z';
+  var WEEK_MEAL_PLAN_UPDATED = '2026-12-30T08:05:22Z';
 
   var TEA_TONIGHT = (function(){
     var todayISO = ymdLocal(new Date());
