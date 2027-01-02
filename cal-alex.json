@@ -35,6 +35,18 @@
    "status": "confirmed",
    "colorId": "4",
    "eventType": "DEFAULT"
+  },
+  {
+   "summary": "Long Weekend",
+   "start": {
+    "date": "2027-02-19"
+   },
+   "end": {
+    "date": "2027-02-22"
+   },
+   "status": "confirmed",
+   "colorId": "5",
+   "eventType": "DEFAULT"
   }
  ]
 }
